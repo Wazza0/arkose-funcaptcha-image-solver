@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model weights, datasets, solve logs (no binary blobs in repo)
+*.pt
+*.onnx
+*.pth
+models/
+data/
+datasets/
+training_harvest/
+**/solves.db*
+**/labeled/
+**/pending/
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

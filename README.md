@@ -1,6 +1,6 @@
 # Arkose FunCaptcha solver
 
-This was the first time I'd ever trained a model. The repo is a small Python library that handles two variants of Arkose Labs' FunCaptcha image challenges, and it ended up at around 100% accuracy on live traffic, which surprised me more than anyone.
+This was the first time I'd ever trained a model. The repo is a Python lib that handles the rock variant FunCaptcha image challenges, and it ended up at around 100% accuracy :) (the ML)
 
 The two variants are rockstack, where you get six tiles of objects alongside a target number and have to click the tile with that many objects, and orbit, where five tiles each show arcs around a yellow anchor and you click the tile where the prompt's character icon sits on the arc with the prompt's digit.
 
@@ -22,7 +22,7 @@ print(result)
 # }
 ```
 
-You can also run it as a one-shot from the shell, which is handy for sanity-checking that a captured frame parses cleanly.
+You can also run it as a one-shot from the shell.
 
 ```bash
 python -m solver.solve --image frame.png --game rockstack --models ./models
